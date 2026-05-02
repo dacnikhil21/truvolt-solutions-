@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About TruVolt Solutions - Founded by Ghanapuram Shivakumar, providing safe, quality, and reliable electrical services.">
+    <title>About Us | TruVolt Solutions</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0B1F3A',
+                        secondary: '#FFFFFF',
+                        accent: '#FFD54F',
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-gray-50 flex flex-col min-h-screen pt-navbar">
+    
+    <!-- Preloader Container -->
+    <div id="preloader_container" class="fixed inset-0 bg-primary z-[9999] flex items-center justify-center">
+        <div id="electrical_loader_content">
+            <div class="energy-ring"></div>
+            <div class="spark spark-1"></div>
+            <div class="spark spark-2"></div>
+            <div class="spark spark-3"></div>
+            <div class="spark spark-4"></div>
+            <img src="images/logo.jpg" alt="TruVolt" class="brand-logo">
+        </div>
+        <div class="electric-flash"></div>
+    </div>
+    
+    <!-- Navbar Container -->
+    <div id="navbar-container"></div>
+
+    <!-- Main Content -->
+    <main class="flex-grow">
+        
+        <!-- Page Header -->
+        <section class="relative bg-black text-white pb-24 overflow-hidden" style="padding-top: 160px !important;">
+            <!-- Background Image -->
+            <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1544724569-5f546fd6f2b6?q=80&w=1964&auto=format&fit=crop')] bg-cover bg-center"></div>
+            <!-- 0.4 Dark Gradient Overlay -->
+            <div class="absolute inset-0 bg-gradient-to-b from-black via-transparent to-black opacity-40"></div>
+            
+            <div class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center z-10" data-aos="fade-up">
+                <div class="bg-black/40 backdrop-blur-md border border-white/10 p-8 md:p-12 rounded-3xl shadow-2xl inline-block">
+                    <h1 class="text-4xl md:text-6xl font-extrabold mb-6 tracking-tight" style="color:#FFFFFF !important;">About <span style="color:#FFD54F !important;">Us</span></h1>
+                    <p class="text-xl font-medium max-w-2xl mx-auto leading-relaxed" style="color:rgba(255,255,255,0.90) !important;">Committed to safety, quality, and reliability in every electrical project we undertake.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Founder Section -->
+        <section class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col lg:flex-row gap-16 items-center">
+                    
+                    <!-- Text Content (Now on Left) -->
+                    <div class="lg:w-7/12" data-aos="fade-right">
+                        <span class="text-accent font-semibold tracking-wider uppercase mb-2 block">Our Leadership</span>
+                        <h2 class="text-3xl md:text-4xl font-bold text-primary mb-6">Meet The Founder</h2>
+                        <h3 class="text-2xl font-medium text-gray-800 mb-4 border-l-4 border-accent pl-4">Ghanapuram Shivakumar</h3>
+                        <p class="text-gray-700 text-lg mb-8 leading-relaxed font-medium">
+                            A B.Tech graduate and dedicated electrical professional, Ghanapuram Shivakumar founded TruVolt Solutions with a passion for practical, reliable, and efficient work. Blending technical knowledge with hands-on expertise, his vision is to deliver trusted workmanship, prioritize safety, and ensure long-lasting electrical solutions for every residential and commercial project.
+                        </p>
+                        <a href="contact.html" class="inline-block btn-primary px-8 py-3 rounded-full font-bold shadow-md">Get in Touch</a>
+                    </div>
+
+                    <!-- Professional Electrician Photo (Now on Right) -->
+                    <div class="lg:w-5/12 relative" data-aos="fade-left">
+                        <img src="https://images.unsplash.com/photo-1605810230434-7631ac76ec81?q=80&w=2070&auto=format&fit=crop" 
+                             alt="Professional Electrician Working" 
+                             class="w-full aspect-square object-cover rounded-3xl shadow-2xl border-4 border-white"
+                             onerror="this.src='https://images.unsplash.com/photo-1581092921461-eab62e97a780?q=80&w=2070&auto=format&fit=crop'">
+                        
+                        <!-- Floating Badge -->
+                        <div class="absolute -bottom-8 -left-8 bg-white border border-gray-100 p-6 rounded-2xl shadow-2xl z-10 hidden sm:flex items-center gap-4">
+                            <div class="w-14 h-14 bg-accent rounded-full flex items-center justify-center text-primary text-2xl font-bold shadow-inner">
+                                5+
+                            </div>
+                            <div>
+                                <p class="font-bold text-xl text-black">Years</p>
+                                <p class="text-sm text-gray-700 font-semibold">Experience</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Vision, Mission, Values -->
+        <section class="py-20 bg-gray-50 border-t border-gray-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+                    
+                    <!-- Vision -->
+                    <div class="bg-white p-10 rounded-2xl shadow-md border-t-4 border-accent" data-aos="fade-up" data-aos-delay="100">
+                        <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-6 text-primary">
+                            <i class="fa-solid fa-eye text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-primary mb-4">Our Vision</h3>
+                        <p class="text-gray-600 text-lg leading-relaxed">
+                            To become a trusted provider of safe and reliable electrical solutions, setting the benchmark for quality and professionalism in the industry.
+                        </p>
+                    </div>
+
+                    <!-- Mission -->
+                    <div class="bg-white p-10 rounded-2xl shadow-md border-t-4 border-primary" data-aos="fade-up" data-aos-delay="200">
+                        <div class="w-14 h-14 bg-accent/20 rounded-full flex items-center justify-center mb-6 text-accent">
+                            <i class="fa-solid fa-bullseye text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-primary mb-4">Our Mission</h3>
+                        <p class="text-gray-600 text-lg leading-relaxed">
+                            To deliver high-quality electrical services with a steadfast focus on safety, efficiency, and unwavering customer satisfaction.
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- Core Values -->
+                <div class="mt-20">
+                    <div class="text-center mb-12" data-aos="fade-up">
+                        <h3 class="text-3xl font-bold text-primary mb-4">Our Core Values</h3>
+                        <div class="w-16 h-1 bg-accent mx-auto rounded-full"></div>
+                    </div>
+                    
+                    <div class="grid grid-cols-2 md:grid-cols-5 gap-6 text-center">
+                        <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow" data-aos="zoom-in" data-aos-delay="100">
+                            <i class="fa-solid fa-shield-halved text-3xl text-accent mb-4"></i>
+                            <h4 class="font-bold text-primary">Safety</h4>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow" data-aos="zoom-in" data-aos-delay="200">
+                            <i class="fa-solid fa-medal text-3xl text-accent mb-4"></i>
+                            <h4 class="font-bold text-primary">Quality</h4>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow" data-aos="zoom-in" data-aos-delay="300">
+                            <i class="fa-solid fa-handshake text-3xl text-accent mb-4"></i>
+                            <h4 class="font-bold text-primary">Reliability</h4>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow" data-aos="zoom-in" data-aos-delay="400">
+                            <i class="fa-solid fa-user-tie text-3xl text-accent mb-4"></i>
+                            <h4 class="font-bold text-primary">Professionalism</h4>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow col-span-2 md:col-span-1 mx-auto w-full max-w-[200px] md:max-w-full" data-aos="zoom-in" data-aos-delay="500">
+                            <i class="fa-solid fa-face-smile text-3xl text-accent mb-4"></i>
+                            <h4 class="font-bold text-primary">Customer Satisfaction</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Container -->
+    <div id="footer-container"></div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

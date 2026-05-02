@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TruVolt Solutions - Reliable Electrical Services You Can Trust. Professional installation, maintenance, and troubleshooting for residential and commercial needs.">
+    <title>TruVolt Solutions | Reliable Electrical Services</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0B1F3A',
+                        secondary: '#FFFFFF',
+                        accent: '#FFD54F',
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-gray-50 flex flex-col min-h-screen pt-navbar">
+    
+    <!-- Preloader Container -->
+    <div id="preloader_container" class="fixed inset-0 bg-primary z-[9999] flex items-center justify-center">
+        <div id="electrical_loader_content">
+            <div class="energy-ring"></div>
+            <div class="spark spark-1"></div>
+            <div class="spark spark-2"></div>
+            <div class="spark spark-3"></div>
+            <div class="spark spark-4"></div>
+            <img src="images/logo.jpg" alt="TruVolt" class="brand-logo">
+        </div>
+        <div class="electric-flash"></div>
+    </div>
+    
+    <!-- Navbar Container -->
+    <div id="navbar-container"></div>
+
+    <!-- Main Content -->
+    <main class="flex-grow">
+        
+        <!-- Hero Section -->
+        <section class="relative bg-black text-white overflow-hidden">
+            <!-- Background Image of professional electrician -->
+            <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1581092160562-40aa08e78837?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-center"></div>
+            <!-- 0.5 Dark Gradient Overlay -->
+            <div class="absolute inset-0 bg-gradient-to-b from-black via-transparent to-black opacity-50"></div>
+            
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 md:py-40 flex flex-col items-center text-center z-10" data-aos="fade-in">
+                <span class="text-yellow-400 font-semibold tracking-[0.2em] uppercase mb-6 text-sm md:text-base border border-yellow-400/50 bg-black/40 backdrop-blur-sm rounded-full px-5 py-1.5 text-shadow-enhanced">Professional Electrical Services</span>
+                <h1 class="text-5xl md:text-7xl font-bold mb-8 leading-tight max-w-5xl text-white tracking-tight text-shadow-enhanced">
+                    Powering Your Home & Business <span class="text-accent">Safely ⚡</span>
+                </h1>
+                <p class="text-lg md:text-xl text-gray-100 mb-10 max-w-2xl text-shadow-enhanced font-medium">
+                    Fast, reliable, and professional electrical services for homes and businesses. Trusted by 100+ customers.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="https://wa.me/917995996070?text=Hello%20TruVolt%20Solutions,%20I%20need%20an%20instant%20quote" target="_blank" class="bg-accent hover:bg-yellow-500 text-primary px-8 py-3 rounded-full font-bold text-lg shadow-lg hover:shadow-2xl hover:scale-105 transform transition-all duration-300 flex items-center justify-center gap-2">
+                        ⚡ Get Instant Quote on WhatsApp
+                    </a>
+                    <a href="services.html" class="glass px-8 py-3 rounded-full font-bold text-lg text-primary hover:bg-primary hover:text-white hover:shadow-2xl hover:scale-105 transform transition-all duration-300">
+                        Explore Our Services
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust Indicators Section -->
+        <section class="relative z-20 -mt-12 md:-mt-16 mx-4 sm:mx-6 lg:mx-auto max-w-7xl" data-aos="fade-up" data-aos-delay="200">
+            <div class="bg-white rounded-2xl shadow-xl border border-gray-100 p-6 md:p-10">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 text-center">
+                    <!-- Item 1 -->
+                    <div class="flex flex-col items-center p-4 rounded-xl hover:-translate-y-2 hover:shadow-lg transition-transform duration-300">
+                        <div class="w-14 h-14 bg-primary/5 rounded-full flex items-center justify-center text-primary mb-4">
+                            <i class="fa-solid fa-certificate text-2xl"></i>
+                        </div>
+                        <h4 class="font-bold text-gray-800 text-sm md:text-base">5+ Years Experience</h4>
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="flex flex-col items-center p-4 rounded-xl hover:-translate-y-2 hover:shadow-lg transition-transform duration-300">
+                        <div class="w-14 h-14 bg-primary/5 rounded-full flex items-center justify-center text-primary mb-4">
+                            <i class="fa-solid fa-circle-check text-2xl"></i>
+                        </div>
+                        <h4 class="font-bold text-gray-800 text-sm md:text-base">100+ Projects Completed</h4>
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="flex flex-col items-center p-4 rounded-xl hover:-translate-y-2 hover:shadow-lg transition-transform duration-300">
+                        <div class="w-14 h-14 bg-primary/5 rounded-full flex items-center justify-center text-primary mb-4">
+                            <i class="fa-solid fa-star text-2xl text-yellow-500"></i>
+                        </div>
+                        <h4 class="font-bold text-gray-800 text-sm md:text-base">4.8★ Customer Rating</h4>
+                    </div>
+                    <!-- Item 4 -->
+                    <div class="flex flex-col items-center p-4 rounded-xl hover:-translate-y-2 hover:shadow-lg transition-transform duration-300">
+                        <div class="w-14 h-14 bg-primary/5 rounded-full flex items-center justify-center text-primary mb-4">
+                            <i class="fa-solid fa-shield-halved text-2xl"></i>
+                        </div>
+                        <h4 class="font-bold text-gray-800 text-sm md:text-base">Safety & Quality Assured</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Overview Grid -->
+        <section class="py-20 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Our Core Services</h2>
+                    <div class="w-24 h-1 bg-accent mx-auto rounded-full"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-10">
+                    <!-- Service Card 1 -->
+                    <div class="bg-white rounded-2xl shadow-sm hover:-translate-y-2 hover:shadow-xl transition-all duration-300 border border-gray-100 flex flex-col group overflow-hidden" data-aos="zoom-in" data-aos-delay="100">
+                        <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?q=80&w=2069&auto=format&fit=crop" 
+                             alt="Electrical Installation" 
+                             class="w-full h-[180px] object-cover"
+                             onerror="this.src='https://images.unsplash.com/photo-1581092160562-40aa08e78837?q=80&w=2070&auto=format&fit=crop'">
+                        <div class="p-8 flex flex-col items-start flex-grow">
+                            <div class="w-16 h-16 bg-gray-50 rounded-2xl flex items-center justify-center mb-6 text-yellow-500 shadow-sm border border-gray-100 group-hover:bg-yellow-400 group-hover:text-white transition-colors duration-300">
+                                <i class="fa-solid fa-bolt text-2xl"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-3">Electrical Installation</h3>
+                            <p class="text-gray-600 mb-6 flex-grow leading-relaxed">
+                                Safe and professional wiring and setup for homes and offices.
+                            </p>
+                            <a href="services.html" class="text-blue-600 font-semibold hover:text-yellow-500 transition-colors flex items-center gap-2 mt-auto">
+                                Learn more <i class="fa-solid fa-arrow-right text-sm"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Service Card 2 -->
+                    <div class="bg-white rounded-2xl shadow-lg border border-gray-100 flex flex-col group overflow-hidden hover:-translate-y-2 hover:shadow-xl transition-all duration-300" data-aos="zoom-in" data-aos-delay="100">
+                        <img src="https://images.unsplash.com/photo-1565538810643-b5771773abfd?q=80&w=2070&auto=format&fit=crop" 
+                             alt="Lighting Solutions" 
+                             class="w-full h-[180px] object-cover"
+                             onerror="this.src='https://images.unsplash.com/photo-1581092160562-40aa08e78837?q=80&w=2070&auto=format&fit=crop'">
+                        <div class="p-8 flex flex-col items-start flex-grow">
+                            <div class="w-16 h-16 bg-gray-50 rounded-2xl flex items-center justify-center mb-6 text-yellow-500 shadow-sm border border-gray-100 group-hover:bg-yellow-400 group-hover:text-white transition-colors duration-300">
+                                <i class="fa-solid fa-lightbulb text-2xl"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-3">Lighting Solutions</h3>
+                            <p class="text-gray-600 mb-6 flex-grow leading-relaxed">
+                                Modern and energy-efficient lighting installation.
+                            </p>
+                            <a href="services.html" class="text-blue-600 font-semibold hover:text-yellow-500 transition-colors flex items-center gap-2 mt-auto">
+                                Learn more <i class="fa-solid fa-arrow-right text-sm"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Service Card 3 -->
+                    <div class="bg-white rounded-2xl shadow-sm hover:-translate-y-2 hover:shadow-xl transition-all duration-300 border border-gray-100 flex flex-col group overflow-hidden" data-aos="zoom-in" data-aos-delay="300">
+                        <img src="https://images.unsplash.com/photo-1581092921461-7031e4bfb83e?q=80&w=2070&auto=format&fit=crop" 
+                             alt="Maintenance & Repair" 
+                             class="w-full h-[180px] object-cover"
+                             onerror="this.src='https://images.unsplash.com/photo-1581092921461-eab62e97a780?q=80&w=2070&auto=format&fit=crop'">
+                        <div class="p-8 flex flex-col items-start flex-grow">
+                            <div class="w-16 h-16 bg-gray-50 rounded-2xl flex items-center justify-center mb-6 text-yellow-500 shadow-sm border border-gray-100 group-hover:bg-yellow-400 group-hover:text-white transition-colors duration-300">
+                                <i class="fa-solid fa-tools text-2xl"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-3">Maintenance & Repair</h3>
+                            <p class="text-gray-600 mb-6 flex-grow leading-relaxed">
+                                Quick fixes and regular maintenance services.
+                            </p>
+                            <a href="services.html" class="text-blue-600 font-semibold hover:text-yellow-500 transition-colors flex items-center gap-2 mt-auto">
+                                Learn more <i class="fa-solid fa-arrow-right text-sm"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Service Card 4 -->
+                    <div class="bg-white rounded-2xl shadow-sm hover:-translate-y-2 hover:shadow-xl transition-all duration-300 border border-gray-100 flex flex-col group overflow-hidden" data-aos="zoom-in" data-aos-delay="400">
+                        <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?q=80&w=2070&auto=format&fit=crop" 
+                             alt="Troubleshooting" 
+                             class="w-full h-[180px] object-cover"
+                             onerror="this.src='https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?q=80&w=2070&auto=format&fit=crop'">
+                        <div class="p-8 flex flex-col items-start flex-grow">
+                            <div class="w-16 h-16 bg-gray-50 rounded-2xl flex items-center justify-center mb-6 text-yellow-500 shadow-sm border border-gray-100 group-hover:bg-yellow-400 group-hover:text-white transition-colors duration-300">
+                                <i class="fa-solid fa-search text-2xl"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-3">Troubleshooting</h3>
+                            <p class="text-gray-600 mb-6 flex-grow leading-relaxed">
+                                Fast diagnosis and issue resolution.
+                            </p>
+                            <a href="services.html" class="text-blue-600 font-semibold hover:text-yellow-500 transition-colors flex items-center gap-2 mt-auto">
+                                Learn more <i class="fa-solid fa-arrow-right text-sm"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mt-12 text-center">
+                    <a href="services.html" class="inline-block btn-primary px-8 py-3 rounded-full font-bold shadow-md">View All Services</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- New Why Choose Us Grid Section -->
+        <section class="py-20 bg-white border-t border-gray-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Why Choose Us</h2>
+                    <div class="w-24 h-1 bg-accent mx-auto rounded-full"></div>
+                </div>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+                    <!-- Item 1 -->
+                    <div class="bg-gray-50 p-8 rounded-2xl shadow-sm border border-gray-100 hover:-translate-y-2 hover:shadow-md transition-all duration-300" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="w-16 h-16 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-6 text-2xl shadow-sm border border-blue-100">
+                            <i class="fa-solid fa-bolt"></i>
+                        </div>
+                        <h4 class="font-bold text-gray-900 text-lg">Fast Response</h4>
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="bg-gray-50 p-8 rounded-2xl shadow-sm border border-gray-100 hover:-translate-y-2 hover:shadow-md transition-all duration-300" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="w-16 h-16 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-6 text-2xl shadow-sm border border-blue-100">
+                            <i class="fa-solid fa-user-check"></i>
+                        </div>
+                        <h4 class="font-bold text-gray-900 text-lg">Skilled Professionals</h4>
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="bg-gray-50 p-8 rounded-2xl shadow-sm border border-gray-100 hover:-translate-y-2 hover:shadow-md transition-all duration-300" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="w-16 h-16 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-6 text-2xl shadow-sm border border-blue-100">
+                            <i class="fa-solid fa-dollar-sign"></i>
+                        </div>
+                        <h4 class="font-bold text-gray-900 text-lg">Affordable Pricing</h4>
+                    </div>
+                    <!-- Item 4 -->
+                    <div class="bg-gray-50 p-8 rounded-2xl shadow-sm border border-gray-100 hover:-translate-y-2 hover:shadow-md transition-all duration-300" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="w-16 h-16 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-6 text-2xl shadow-sm border border-blue-100">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <h4 class="font-bold text-gray-900 text-lg">Safety First</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Existing Why Choose Us (Detailed) -->
+        <section class="py-20 bg-white relative overflow-hidden border-t border-gray-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="flex flex-col lg:flex-row gap-16 items-center">
+                    <div class="lg:w-1/2" data-aos="fade-right">
+                        <h2 class="text-3xl md:text-5xl font-bold mb-6 text-primary tracking-tight">Why Choose <span class="text-accent">TruVolt Solutions?</span></h2>
+                        <p class="text-gray-900 mb-8 text-lg font-bold leading-relaxed">
+                            We pride ourselves on delivering top-notch electrical services with an unwavering commitment to safety, quality, and customer satisfaction.
+                        </p>
+                        
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <div class="flex items-start gap-4">
+                                <div class="mt-1 w-10 h-10 rounded-full bg-accent/20 flex items-center justify-center flex-shrink-0 text-yellow-600 drop-shadow-sm border border-accent/30">
+                                    <i class="fa-solid fa-check text-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-lg text-primary">Experienced Professional</h4>
+                                    <p class="text-sm text-gray-800 font-semibold mt-1">Years of hands-on expertise.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <div class="mt-1 w-10 h-10 rounded-full bg-accent/20 flex items-center justify-center flex-shrink-0 text-yellow-600 drop-shadow-sm border border-accent/30">
+                                    <i class="fa-solid fa-check text-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-lg text-primary">Quality Workmanship</h4>
+                                    <p class="text-sm text-gray-800 font-semibold mt-1">Precision in every project.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <div class="mt-1 w-10 h-10 rounded-full bg-accent/20 flex items-center justify-center flex-shrink-0 text-yellow-600 drop-shadow-sm border border-accent/30">
+                                    <i class="fa-solid fa-check text-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-lg text-primary">Safety Focused</h4>
+                                    <p class="text-sm text-gray-800 font-semibold mt-1">Strict adherence to safety standards.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <div class="mt-1 w-10 h-10 rounded-full bg-accent/20 flex items-center justify-center flex-shrink-0 text-yellow-600 drop-shadow-sm border border-accent/30">
+                                    <i class="fa-solid fa-check text-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-lg text-primary">Trusted Brands</h4>
+                                    <p class="text-sm text-gray-800 font-semibold mt-1">Only reliable materials used.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="lg:w-1/2 w-full" data-aos="fade-left">
+                        <div class="relative">
+                            <img src="https://images.unsplash.com/photo-1558403194-611308249627?q=80&w=2070&auto=format&fit=crop" alt="Electrician at work" class="rounded-2xl shadow-2xl w-full object-cover h-[400px] border-8 border-white">
+                            <div class="absolute -bottom-6 -left-6 bg-white border-2 border-primary/10 p-6 rounded-2xl shadow-2xl flex items-center gap-4">
+                                <div class="w-14 h-14 bg-accent rounded-full flex items-center justify-center text-primary text-2xl font-bold shadow-inner">
+                                    5+
+                                </div>
+                                <div>
+                                    <p class="font-bold text-xl text-primary">Years</p>
+                                    <p class="text-sm text-primary font-bold">Of Experience</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trusted Brands Section -->
+        <section class="py-16 bg-white border-b border-gray-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-10" data-aos="fade-up">
+                    <h3 class="text-xl font-bold text-gray-500 uppercase tracking-widest">Brands We Trust</h3>
+                </div>
+                
+                <!-- Auto-Scrolling Brand Marquee -->
+                <div class="brands-viewport" data-aos="fade-up" data-aos-delay="100">
+                    <div class="brands-track">
+                        <!-- First set -->
+                        <div class="flex items-center gap-3 bg-gray-50 hover:bg-white border border-gray-200 px-6 py-3 rounded-full shadow-sm hover:shadow-md transition-all flex-shrink-0 cursor-pointer group">
+                            <div class="w-10 h-10 rounded-full bg-primary/10 group-hover:bg-blue-600 group-hover:text-white text-primary flex items-center justify-center font-bold text-sm transition-colors">SE</div>
+                            <span class="text-lg font-bold text-primary group-hover:text-blue-600 transition-colors whitespace-nowrap">Schneider Electric</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-gray-50 hover:bg-white border border-gray-200 px-6 py-3 rounded-full shadow-sm hover:shadow-md transition-all flex-shrink-0 cursor-pointer group">
+                            <div class="w-10 h-10 rounded-full bg-primary/10 group-hover:bg-red-600 group-hover:text-white text-primary flex items-center justify-center font-bold text-sm transition-colors">L</div>
+                            <span class="text-lg font-bold text-primary group-hover:text-red-600 transition-colors whitespace-nowrap">Legrand</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-gray-50 hover:bg-white border border-gray-200 px-6 py-3 rounded-full shadow-sm hover:shadow-md transition-all flex-shrink-0 cursor-pointer group">
+                            <div class="w-10 h-10 rounded-full bg-primary/10 group-hover:bg-red-500 group-hover:text-white text-primary flex items-center justify-center font-bold text-sm transition-colors">H</div>
+                            <span class="text-lg font-bold text-primary group-hover:text-red-500 transition-colors whitespace-nowrap">HAVELLS</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-gray-50 hover:bg-white border border-gray-200 px-6 py-3 rounded-full shadow-sm hover:shadow-md transition-all flex-shrink-0 cursor-pointer group">
+                            <div class="w-10 h-10 rounded-full bg-primary/10 group-hover:bg-blue-800 group-hover:text-white text-primary flex items-center justify-center font-bold text-sm transition-colors">P</div>
+                            <span class="text-lg font-bold text-primary group-hover:text-blue-800 transition-colors whitespace-nowrap">POLYCAB</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-gray-50 hover:bg-white border border-gray-200 px-6 py-3 rounded-full shadow-sm hover:shadow-md transition-all flex-shrink-0 cursor-pointer group">
+                            <div class="w-10 h-10 rounded-full bg-primary/10 group-hover:bg-orange-500 group-hover:text-white text-primary flex items-center justify-center font-bold text-sm transition-colors">F</div>
+                            <span class="text-lg font-bold text-primary group-hover:text-orange-500 transition-colors whitespace-nowrap">Finolex</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-gray-50 hover:bg-white border border-gray-200 px-6 py-3 rounded-full shadow-sm hover:shadow-md transition-all flex-shrink-0 cursor-pointer group">
+                            <div class="w-10 h-10 rounded-full bg-primary/10 group-hover:bg-blue-500 group-hover:text-white text-primary flex items-center justify-center font-bold text-sm transition-colors">A</div>
+                            <span class="text-lg font-bold text-primary group-hover:text-blue-500 transition-colors whitespace-nowrap">Anchor</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-gray-50 hover:bg-white border border-gray-200 px-6 py-3 rounded-full shadow-sm hover:shadow-md transition-all flex-shrink-0 cursor-pointer group">
+                            <div class="w-10 h-10 rounded-full bg-primary/10 group-hover:bg-red-600 group-hover:text-white text-primary flex items-center justify-center font-bold text-sm transition-colors">ABB</div>
+                            <span class="text-lg font-bold text-primary group-hover:text-red-600 transition-colors whitespace-nowrap">ABB</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-gray-50 hover:bg-white border border-gray-200 px-6 py-3 rounded-full shadow-sm hover:shadow-md transition-all flex-shrink-0 cursor-pointer group">
+                            <div class="w-10 h-10 rounded-full bg-primary/10 group-hover:bg-blue-700 group-hover:text-white text-primary flex items-center justify-center font-bold text-sm transition-colors">C</div>
+                            <span class="text-lg font-bold text-primary group-hover:text-blue-700 transition-colors whitespace-nowrap">Crompton</span>
+                        </div>
+                        <!-- Duplicate set for seamless loop -->
+                        <div class="flex items-center gap-3 bg-gray-50 hover:bg-white border border-gray-200 px-6 py-3 rounded-full shadow-sm hover:shadow-md transition-all flex-shrink-0 cursor-pointer group">
+                            <div class="w-10 h-10 rounded-full bg-primary/10 group-hover:bg-blue-600 group-hover:text-white text-primary flex items-center justify-center font-bold text-sm transition-colors">SE</div>
+                            <span class="text-lg font-bold text-primary group-hover:text-blue-600 transition-colors whitespace-nowrap">Schneider Electric</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-gray-50 hover:bg-white border border-gray-200 px-6 py-3 rounded-full shadow-sm hover:shadow-md transition-all flex-shrink-0 cursor-pointer group">
+                            <div class="w-10 h-10 rounded-full bg-primary/10 group-hover:bg-red-600 group-hover:text-white text-primary flex items-center justify-center font-bold text-sm transition-colors">L</div>
+                            <span class="text-lg font-bold text-primary group-hover:text-red-600 transition-colors whitespace-nowrap">Legrand</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-gray-50 hover:bg-white border border-gray-200 px-6 py-3 rounded-full shadow-sm hover:shadow-md transition-all flex-shrink-0 cursor-pointer group">
+                            <div class="w-10 h-10 rounded-full bg-primary/10 group-hover:bg-red-500 group-hover:text-white text-primary flex items-center justify-center font-bold text-sm transition-colors">H</div>
+                            <span class="text-lg font-bold text-primary group-hover:text-red-500 transition-colors whitespace-nowrap">HAVELLS</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-gray-50 hover:bg-white border border-gray-200 px-6 py-3 rounded-full shadow-sm hover:shadow-md transition-all flex-shrink-0 cursor-pointer group">
+                            <div class="w-10 h-10 rounded-full bg-primary/10 group-hover:bg-blue-800 group-hover:text-white text-primary flex items-center justify-center font-bold text-sm transition-colors">P</div>
+                            <span class="text-lg font-bold text-primary group-hover:text-blue-800 transition-colors whitespace-nowrap">POLYCAB</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-gray-50 hover:bg-white border border-gray-200 px-6 py-3 rounded-full shadow-sm hover:shadow-md transition-all flex-shrink-0 cursor-pointer group">
+                            <div class="w-10 h-10 rounded-full bg-primary/10 group-hover:bg-orange-500 group-hover:text-white text-primary flex items-center justify-center font-bold text-sm transition-colors">F</div>
+                            <span class="text-lg font-bold text-primary group-hover:text-orange-500 transition-colors whitespace-nowrap">Finolex</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-gray-50 hover:bg-white border border-gray-200 px-6 py-3 rounded-full shadow-sm hover:shadow-md transition-all flex-shrink-0 cursor-pointer group">
+                            <div class="w-10 h-10 rounded-full bg-primary/10 group-hover:bg-blue-500 group-hover:text-white text-primary flex items-center justify-center font-bold text-sm transition-colors">A</div>
+                            <span class="text-lg font-bold text-primary group-hover:text-blue-500 transition-colors whitespace-nowrap">Anchor</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-gray-50 hover:bg-white border border-gray-200 px-6 py-3 rounded-full shadow-sm hover:shadow-md transition-all flex-shrink-0 cursor-pointer group">
+                            <div class="w-10 h-10 rounded-full bg-primary/10 group-hover:bg-red-600 group-hover:text-white text-primary flex items-center justify-center font-bold text-sm transition-colors">ABB</div>
+                            <span class="text-lg font-bold text-primary group-hover:text-red-600 transition-colors whitespace-nowrap">ABB</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-gray-50 hover:bg-white border border-gray-200 px-6 py-3 rounded-full shadow-sm hover:shadow-md transition-all flex-shrink-0 cursor-pointer group">
+                            <div class="w-10 h-10 rounded-full bg-primary/10 group-hover:bg-blue-700 group-hover:text-white text-primary flex items-center justify-center font-bold text-sm transition-colors">C</div>
+                            <span class="text-lg font-bold text-primary group-hover:text-blue-700 transition-colors whitespace-nowrap">Crompton</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Recent Projects Section -->
+        <section class="py-20 bg-white border-b border-gray-100 overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Our Recent Projects</h2>
+                    <div class="w-24 h-1 bg-accent mx-auto rounded-full"></div>
+                    <p class="mt-6 text-gray-600 max-w-2xl mx-auto text-lg">Take a look at some of our real-time on-site electrical work and installations.</p>
+                </div>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-10">
+                    <!-- Project 1 -->
+                    <div class="bg-white rounded-2xl shadow-sm hover:-translate-y-2 hover:shadow-xl transition-all duration-300 border border-gray-100 flex flex-col group overflow-hidden" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="h-56 sm:h-64 overflow-hidden relative">
+                            <img src="images/projects/project_1.jpg" alt="Pole Maintenance" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                        </div>
+                        <div class="p-6 flex flex-col items-start flex-grow">
+                            <h4 class="text-xl font-bold text-gray-900 mb-2">Pole Installation</h4>
+                            <p class="text-gray-600 text-sm leading-relaxed">Professional line work</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="bg-white rounded-2xl shadow-sm hover:-translate-y-2 hover:shadow-xl transition-all duration-300 border border-gray-100 flex flex-col group overflow-hidden" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="h-56 sm:h-64 overflow-hidden relative">
+                            <img src="images/projects/project_2.jpg" alt="Transformer Installation" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                        </div>
+                        <div class="p-6 flex flex-col items-start flex-grow">
+                            <h4 class="text-xl font-bold text-gray-900 mb-2">Transformer Setup</h4>
+                            <p class="text-gray-600 text-sm leading-relaxed">Heavy equipment integration</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="bg-white rounded-2xl shadow-sm hover:-translate-y-2 hover:shadow-xl transition-all duration-300 border border-gray-100 flex flex-col group overflow-hidden" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="h-56 sm:h-64 overflow-hidden relative">
+                            <img src="images/projects/project_3.jpg" alt="Electrical Panel" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                        </div>
+                        <div class="p-6 flex flex-col items-start flex-grow">
+                            <h4 class="text-xl font-bold text-gray-900 mb-2">Control Panels</h4>
+                            <p class="text-gray-600 text-sm leading-relaxed">Charging stations & distribution</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="bg-white rounded-2xl shadow-sm hover:-translate-y-2 hover:shadow-xl transition-all duration-300 border border-gray-100 flex flex-col group overflow-hidden" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="h-56 sm:h-64 overflow-hidden relative">
+                            <img src="images/projects/project_4.jpg" alt="Substation Maintenance" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                        </div>
+                        <div class="p-6 flex flex-col items-start flex-grow">
+                            <h4 class="text-xl font-bold text-gray-900 mb-2">Substation Work</h4>
+                            <p class="text-gray-600 text-sm leading-relaxed">High-voltage safety compliance</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="py-20 bg-gray-50 border-t border-gray-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">What Our Clients Say</h2>
+                    <div class="w-24 h-1 bg-accent mx-auto rounded-full"></div>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Testimonial 1 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:-translate-y-2 hover:shadow-lg transition-all duration-300" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="flex text-yellow-400 mb-6 text-sm gap-1">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-gray-600 italic mb-8 leading-relaxed">"Very fast service and professional work. Highly recommended!"</p>
+                        <div class="flex items-center gap-4 mt-auto">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=150&auto=format&fit=crop" 
+                                 alt="Ramesh Profile" 
+                                 class="w-12 h-12 rounded-full object-cover shadow-sm border border-gray-100">
+                            <h4 class="font-bold text-gray-900">Ramesh</h4>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:-translate-y-2 hover:shadow-lg transition-all duration-300" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="flex text-yellow-400 mb-6 text-sm gap-1">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-gray-600 italic mb-8 leading-relaxed">"Quick response and solved my issue perfectly."</p>
+                        <div class="flex items-center gap-4 mt-auto">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=150&auto=format&fit=crop" 
+                                 alt="Suresh Profile" 
+                                 class="w-12 h-12 rounded-full object-cover shadow-sm border border-gray-100">
+                            <h4 class="font-bold text-gray-900">Suresh</h4>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:-translate-y-2 hover:shadow-lg transition-all duration-300" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="flex text-yellow-400 mb-6 text-sm gap-1">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-gray-600 italic mb-8 leading-relaxed">"Affordable and reliable service. Will call again."</p>
+                        <div class="flex items-center gap-4 mt-auto">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=150&auto=format&fit=crop" 
+                                 alt="Priya Profile" 
+                                 class="w-12 h-12 rounded-full object-cover shadow-sm border border-gray-100">
+                            <h4 class="font-bold text-gray-900">Priya</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA + Contact Form Section -->
+        <section class="py-16 bg-primary text-white border-t-8 border-accent">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col lg:flex-row gap-12 items-start">
+
+                    <!-- Left: CTA Info -->
+                    <div class="lg:w-1/2 text-center lg:text-left" data-aos="fade-right">
+                        <h2 class="text-3xl md:text-5xl font-extrabold mb-4 text-white">Need Reliable Electrical Services?</h2>
+                        <p class="text-lg md:text-xl mb-8 text-white max-w-xl font-medium">
+                            Fast, safe, and professional electrical solutions for your home and business. We are available 24/7.
+                        </p>
+
+                        <!-- Trust Points -->
+                        <div class="flex flex-wrap justify-center lg:justify-start gap-4 mb-8 text-accent font-bold uppercase tracking-widest text-xs md:text-sm">
+                            <span class="flex items-center gap-2"><i class="fa-solid fa-check-circle"></i> Quick Response</span>
+                            <span class="flex items-center gap-2"><i class="fa-solid fa-check-circle"></i> Affordable Pricing</span>
+                            <span class="flex items-center gap-2"><i class="fa-solid fa-check-circle"></i> 24/7 Support</span>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-4">
+                            <a href="https://wa.me/917995996070?text=Hello%20TruVolt%20Solutions,%20I%20need%20electrical%20service" target="_blank" class="inline-flex items-center justify-center gap-3 bg-accent text-primary hover:bg-white hover:scale-105 transition-all px-8 py-4 rounded-full font-black text-lg shadow-xl">
+                                <i class="fa-brands fa-whatsapp text-2xl"></i> ⚡ Chat on WhatsApp
+                            </a>
+                            <a href="tel:+917995996070" class="inline-flex items-center justify-center gap-3 border-2 border-white text-white hover:bg-white hover:text-primary hover:scale-105 transition-all px-8 py-4 rounded-full font-black text-lg shadow-xl">
+                                <i class="fa-solid fa-phone"></i> 📞 Call Now
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right: Quick Contact Form -->
+                    <div class="lg:w-1/2 w-full" data-aos="fade-left">
+                        <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-8">
+                            <h3 class="text-xl font-bold text-white mb-6">Send Us a Quick Message</h3>
+                            <form action="#" method="POST" class="space-y-4" onsubmit="event.preventDefault(); submitFormToWhatsApp('cta_name','cta_phone','cta_service','cta_message');">
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                    <div>
+                                        <label class="block text-sm font-semibold text-white/80 mb-1">Your Name</label>
+                                        <input type="text" id="cta_name" name="name" placeholder="John Doe" required
+                                            class="w-full px-4 py-3 rounded-lg bg-white/20 border border-white/30 text-white placeholder-white/50 focus:outline-none focus:ring-2 focus:ring-accent">
+                                    </div>
+                                    <div>
+                                        <label class="block text-sm font-semibold text-white/80 mb-1">Phone Number</label>
+                                        <input type="tel" id="cta_phone" name="phone" placeholder="+91 XXXXX XXXXX" required
+                                            class="w-full px-4 py-3 rounded-lg bg-white/20 border border-white/30 text-white placeholder-white/50 focus:outline-none focus:ring-2 focus:ring-accent">
+                                    </div>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-semibold text-white/80 mb-1">Service Required</label>
+                                    <select id="cta_service" name="service"
+                                        class="w-full px-4 py-3 rounded-lg bg-white/20 border border-white/30 text-white focus:outline-none focus:ring-2 focus:ring-accent">
+                                        <option value="" class="text-gray-800">Select a service...</option>
+                                        <option value="Electrical Installation" class="text-gray-800">Electrical Installation</option>
+                                        <option value="Lighting Solutions" class="text-gray-800">Lighting Solutions</option>
+                                        <option value="Maintenance & Repair" class="text-gray-800">Maintenance &amp; Repair</option>
+                                        <option value="Electrical Troubleshooting" class="text-gray-800">Troubleshooting</option>
+                                        <option value="LT & HT Works" class="text-gray-800">LT &amp; HT Works</option>
+                                        <option value="Other" class="text-gray-800">Other</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-semibold text-white/80 mb-1">Message</label>
+                                    <textarea id="cta_message" name="message" rows="3" placeholder="How can we help you?"
+                                        class="w-full px-4 py-3 rounded-lg bg-white/20 border border-white/30 text-white placeholder-white/50 focus:outline-none focus:ring-2 focus:ring-accent"></textarea>
+                                </div>
+                                <button type="submit" id="cta_submit"
+                                    class="w-full bg-accent text-primary font-black py-4 rounded-lg text-lg hover:bg-yellow-400 hover:scale-[1.02] transition-all shadow-lg flex items-center justify-center gap-2">
+                                    <i class="fa-brands fa-whatsapp text-xl"></i> Send via WhatsApp
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Container -->
+    <div id="footer-container"></div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
